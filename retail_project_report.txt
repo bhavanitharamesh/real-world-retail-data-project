@@ -1,0 +1,24 @@
+
+REAL WORLD RETAIL DATA PROJECT REPORT
+
+Total Sales: 278500
+
+Total Profit: 57700
+
+Key Findings:
+
+1. Laptop generated the highest revenue.
+
+2. North and South regions contributed
+significantly to sales.
+
+3. Sales and Profit show a positive relationship.
+
+4. Retail data analysis helps businesses
+identify profitable products and regions.
+
+Conclusion:
+
+The project demonstrates how data analysis
+can support business decision-making
+using real-world retail data.
